@@ -1,0 +1,590 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:2:1-89:12
+INJECTED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:2:1-89:12
+INJECTED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:2:1-89:12
+INJECTED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:2:1-89:12
+MERGED from [androidx.databinding:viewbinding:8.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\99ca88cdc44c23088072ed9a375a813e\workspace\transformed\jetified-viewbinding-8.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\308454ed809e3f38e19ee1b211d44964\workspace\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.camera:camera-video:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\e4dd9e475bc457115b7324da4b796340\workspace\transformed\jetified-camera-video-1.3.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\e45b58b2849cbb1fc9033c5a0690bfc4\workspace\transformed\jetified-camera-lifecycle-1.3.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\3590c0df826f2380fe61daf079526cde\workspace\transformed\jetified-camera-core-1.3.4\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-view:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\512b56db605ed03611bd325c2716e4c6\workspace\transformed\jetified-camera-view-1.3.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\61f1564ea64e4793743794a631eff82d\workspace\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\04e44cd1a49b856e5c401caccb876b51\workspace\transformed\constraintlayout-2.0.1\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\005c8c6762ed4a3f1d65b03ecf5f8409\workspace\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [xyz.rementia:openwakeword:0.1.5] C:\Users\delta\.gradle\caches\9.3.0\transforms\97ff214ed9fff2045d4c1b2200791a06\workspace\transformed\jetified-openwakeword-0.1.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\5d04b0c41fc42c8ed1713e11aa91a643\workspace\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\6acddf719b7d8a29264cda0ff32e9100\workspace\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.android.billingclient:billing-ktx:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\71c5bdf9fb3da517b990faa5e7b51283\workspace\transformed\jetified-billing-ktx-7.1.1\AndroidManifest.xml:2:1-11:12
+MERGED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:2:1-38:12
+MERGED from [com.google.android.gms:play-services-location:19.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9a4917d0cdc98ba8a38e2e5ae0206ad4\workspace\transformed\jetified-play-services-location-19.0.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\b181c4e1908a7fbc726629cf65d6abbd\workspace\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\86164887cb2296a9cbf7253651489e8b\workspace\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\3be9b8c41fc2ddee1b5f94a7f927403d\workspace\transformed\jetified-play-services-places-placereport-17.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9cde68e7610a04fecc2f5d8dfc6fb1c3\workspace\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\078487dcabd8dff62dc5ccc1321e6966\workspace\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\7e414c4cf68a6cad66fe2a6566a48c9d\workspace\transformed\jetified-activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\23fa8daa5081fab5130798a7f6cbf3e7\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\2a759a0389ec6265c704326607d2489b\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\7b335fdac03d8df2cbf007e9d955691b\workspace\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\77eabb246a0f26c9f557a1688cc40da3\workspace\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\3dc55d49db575d4b9ff414f659e56f1d\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\ea4d9bdc257e47fcbf060458cbfd209c\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\f45a4ba34128261e2624704ad32b818e\workspace\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\fc0d49c883c5f842a6da0a3d367e968a\workspace\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\f275749f037b87bde9ce39c99a114871\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\75c0d9906d5734752ace4123064b3312\workspace\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\265e1b8ec982a88ccd460c23a785a1fa\workspace\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\31323afea8c5060a19304b22341694cb\workspace\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\ac3dd766a4acca34aaf91a9ab1904ba1\workspace\transformed\lifecycle-viewmodel-2.8.3\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\12db9e5e0e5d8176e00a0683c28ad2d8\workspace\transformed\jetified-lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\3f26993774ded5bc98913935a73c3c8d\workspace\transformed\jetified-lifecycle-livedata-core-ktx-2.8.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\5659becb5c6f7e122863ba06f8bd5ee4\workspace\transformed\jetified-lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\9b86f79bbc4eada64c9ceb94169a8a44\workspace\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\81e83a2578dae94de5dfc6b835d9b6b4\workspace\transformed\lifecycle-livedata-core-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\aea07dc4909accc35f686351da82da4c\workspace\transformed\lifecycle-livedata-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\0e92422848dc7e258f439b10e6fc3994\workspace\transformed\jetified-lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\5438f01aad303f4a006895687d9b6f10\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\c8b5395c9674f190eba71e062ec50769\workspace\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\eca3fbc02f94e735f1c2d7fcf74a9bab\workspace\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\delta\.gradle\caches\9.3.0\transforms\ad8f021e6ba4da88830e1a572cceb381\workspace\transformed\jetified-security-crypto-1.1.0-alpha06\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\76309bb0c937a76d12df1c3ff4cec575\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\d25d146d41c090dfa0a71b1d6309a616\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1af665aadaeaf1c98654edb6e9eb5b7\workspace\transformed\exifinterface-1.3.2\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\7ffee465371a9fae2cbc5a0f91ca26c0\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\c1ad5e3587a883e2d8c311dd2b8c9e05\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\906f4917c742b88ebf5e0b1826924f74\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\f8e8f78f1ee7575dfbb4e1e3f41270dc\workspace\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:15:1-37:12
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.datatransport:transport-api:3.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\b91a524b59467082634ac27cec1eafb1\workspace\transformed\jetified-transport-api-3.0.0\AndroidManifest.xml:15:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\4f94b9f143586cf7713d885627934345\workspace\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\04ed953f9ec7395fc28bfa05d4fc841b\workspace\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9dfeb2f6f4835166a7a96495f0453312\workspace\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\5271ad1789c6cb4caae5a12df0bb6bfd\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\5ce04e01efbcf7db2e46c20f2d503406\workspace\transformed\jetified-firebase-encoders-json-18.0.0\AndroidManifest.xml:15:1-23:12
+MERGED from [com.microsoft.onnxruntime:onnxruntime-android:1.18.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\72bb05abf0e553eea66fa928ca688bb4\workspace\transformed\jetified-onnxruntime-android-1.18.0\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:4:5-71
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:4:22-68
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:5:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:25:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:25:5-67
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:5:22-64
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:6:5-77
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:6:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MICROPHONE
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:7:5-88
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:7:22-85
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:8:5-77
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:8:22-74
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:9:5-81
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:9:22-78
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:10:5-65
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:10:22-62
+uses-feature#android.hardware.camera
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:11:5-85
+	android:required
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:11:58-82
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:11:19-57
+uses-permission#com.android.vending.BILLING
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:12:5-67
+MERGED from [com.android.billingclient:billing-ktx:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\71c5bdf9fb3da517b990faa5e7b51283\workspace\transformed\jetified-billing-ktx-7.1.1\AndroidManifest.xml:9:5-67
+MERGED from [com.android.billingclient:billing-ktx:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\71c5bdf9fb3da517b990faa5e7b51283\workspace\transformed\jetified-billing-ktx-7.1.1\AndroidManifest.xml:9:5-67
+MERGED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:10:5-67
+MERGED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:10:5-67
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:12:22-64
+uses-permission#android.permission.VIBRATE
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:13:5-66
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:13:22-63
+queries
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:21:5-26:15
+MERGED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:12:5-19:15
+MERGED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:12:5-19:15
+intent#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:22:9-25:18
+action#android.intent.action.MAIN
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:23:13-65
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:23:21-62
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:24:13-73
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:24:23-70
+application
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:28:5-88:19
+INJECTED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:28:5-88:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\308454ed809e3f38e19ee1b211d44964\workspace\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\308454ed809e3f38e19ee1b211d44964\workspace\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\3590c0df826f2380fe61daf079526cde\workspace\transformed\jetified-camera-core-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\3590c0df826f2380fe61daf079526cde\workspace\transformed\jetified-camera-core-1.3.4\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\04e44cd1a49b856e5c401caccb876b51\workspace\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\04e44cd1a49b856e5c401caccb876b51\workspace\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:21:5-36:19
+MERGED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:21:5-36:19
+MERGED from [com.google.android.gms:play-services-location:19.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9a4917d0cdc98ba8a38e2e5ae0206ad4\workspace\transformed\jetified-play-services-location-19.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-location:19.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9a4917d0cdc98ba8a38e2e5ae0206ad4\workspace\transformed\jetified-play-services-location-19.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\b181c4e1908a7fbc726629cf65d6abbd\workspace\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\b181c4e1908a7fbc726629cf65d6abbd\workspace\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\86164887cb2296a9cbf7253651489e8b\workspace\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\86164887cb2296a9cbf7253651489e8b\workspace\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\3be9b8c41fc2ddee1b5f94a7f927403d\workspace\transformed\jetified-play-services-places-placereport-17.0.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\3be9b8c41fc2ddee1b5f94a7f927403d\workspace\transformed\jetified-play-services-places-placereport-17.0.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9cde68e7610a04fecc2f5d8dfc6fb1c3\workspace\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9cde68e7610a04fecc2f5d8dfc6fb1c3\workspace\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\9b86f79bbc4eada64c9ceb94169a8a44\workspace\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\9b86f79bbc4eada64c9ceb94169a8a44\workspace\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\7ffee465371a9fae2cbc5a0f91ca26c0\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\7ffee465371a9fae2cbc5a0f91ca26c0\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\906f4917c742b88ebf5e0b1826924f74\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\906f4917c742b88ebf5e0b1826924f74\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:25:5-39:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:30:9-41
+	android:icon
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:31:9-43
+	android:allowBackup
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:29:9-35
+	android:theme
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:32:9-44
+activity#com.voiceassist.app.MainActivity
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:34:9-41:20
+	android:exported
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:36:13-36
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:35:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:37:13-40:29
+activity#com.voiceassist.app.SignInActivity
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:43:9-46:51
+	android:exported
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:45:13-37
+	android:theme
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:46:13-48
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:44:13-43
+activity#com.voiceassist.app.DescribeSurroundingsActivity
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:48:9-51:51
+	android:exported
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:50:13-37
+	android:theme
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:51:13-48
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:49:13-57
+service#com.voiceassist.app.TailorWakeService
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:58:9-61:58
+	android:exported
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:60:13-37
+	android:foregroundServiceType
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:61:13-55
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:59:13-46
+receiver#com.voiceassist.app.BootReceiver
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:63:9-69:20
+	android:exported
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:65:13-36
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:64:13-41
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:66:13-68:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:67:17-79
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:67:25-76
+service#com.voiceassist.app.VoiceAccessibilityService
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:76:9-86:19
+	android:exported
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:79:13-36
+	android:permission
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:78:13-79
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:77:13-54
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:80:13-82:29
+action#android.accessibilityservice.AccessibilityService
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:81:17-92
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:81:25-89
+meta-data#android.accessibilityservice
+ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:83:13-85:72
+	android:resource
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:85:17-69
+	android:name
+		ADDED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml:84:17-60
+uses-sdk
+INJECTED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\99ca88cdc44c23088072ed9a375a813e\workspace\transformed\jetified-viewbinding-8.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\99ca88cdc44c23088072ed9a375a813e\workspace\transformed\jetified-viewbinding-8.5.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\308454ed809e3f38e19ee1b211d44964\workspace\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\308454ed809e3f38e19ee1b211d44964\workspace\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.camera:camera-video:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\e4dd9e475bc457115b7324da4b796340\workspace\transformed\jetified-camera-video-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\e4dd9e475bc457115b7324da4b796340\workspace\transformed\jetified-camera-video-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\e45b58b2849cbb1fc9033c5a0690bfc4\workspace\transformed\jetified-camera-lifecycle-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\e45b58b2849cbb1fc9033c5a0690bfc4\workspace\transformed\jetified-camera-lifecycle-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\3590c0df826f2380fe61daf079526cde\workspace\transformed\jetified-camera-core-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\3590c0df826f2380fe61daf079526cde\workspace\transformed\jetified-camera-core-1.3.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\512b56db605ed03611bd325c2716e4c6\workspace\transformed\jetified-camera-view-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\512b56db605ed03611bd325c2716e4c6\workspace\transformed\jetified-camera-view-1.3.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\61f1564ea64e4793743794a631eff82d\workspace\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\61f1564ea64e4793743794a631eff82d\workspace\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\04e44cd1a49b856e5c401caccb876b51\workspace\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\04e44cd1a49b856e5c401caccb876b51\workspace\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\005c8c6762ed4a3f1d65b03ecf5f8409\workspace\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\005c8c6762ed4a3f1d65b03ecf5f8409\workspace\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [xyz.rementia:openwakeword:0.1.5] C:\Users\delta\.gradle\caches\9.3.0\transforms\97ff214ed9fff2045d4c1b2200791a06\workspace\transformed\jetified-openwakeword-0.1.5\AndroidManifest.xml:5:5-44
+MERGED from [xyz.rementia:openwakeword:0.1.5] C:\Users\delta\.gradle\caches\9.3.0\transforms\97ff214ed9fff2045d4c1b2200791a06\workspace\transformed\jetified-openwakeword-0.1.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\5d04b0c41fc42c8ed1713e11aa91a643\workspace\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\5d04b0c41fc42c8ed1713e11aa91a643\workspace\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\6acddf719b7d8a29264cda0ff32e9100\workspace\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\6acddf719b7d8a29264cda0ff32e9100\workspace\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.android.billingclient:billing-ktx:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\71c5bdf9fb3da517b990faa5e7b51283\workspace\transformed\jetified-billing-ktx-7.1.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.android.billingclient:billing-ktx:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\71c5bdf9fb3da517b990faa5e7b51283\workspace\transformed\jetified-billing-ktx-7.1.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:6:5-8:41
+MERGED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:6:5-8:41
+MERGED from [com.google.android.gms:play-services-location:19.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9a4917d0cdc98ba8a38e2e5ae0206ad4\workspace\transformed\jetified-play-services-location-19.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-location:19.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9a4917d0cdc98ba8a38e2e5ae0206ad4\workspace\transformed\jetified-play-services-location-19.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\b181c4e1908a7fbc726629cf65d6abbd\workspace\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\b181c4e1908a7fbc726629cf65d6abbd\workspace\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\86164887cb2296a9cbf7253651489e8b\workspace\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\86164887cb2296a9cbf7253651489e8b\workspace\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\3be9b8c41fc2ddee1b5f94a7f927403d\workspace\transformed\jetified-play-services-places-placereport-17.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\3be9b8c41fc2ddee1b5f94a7f927403d\workspace\transformed\jetified-play-services-places-placereport-17.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9cde68e7610a04fecc2f5d8dfc6fb1c3\workspace\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9cde68e7610a04fecc2f5d8dfc6fb1c3\workspace\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\078487dcabd8dff62dc5ccc1321e6966\workspace\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\078487dcabd8dff62dc5ccc1321e6966\workspace\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\7e414c4cf68a6cad66fe2a6566a48c9d\workspace\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\7e414c4cf68a6cad66fe2a6566a48c9d\workspace\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\23fa8daa5081fab5130798a7f6cbf3e7\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\23fa8daa5081fab5130798a7f6cbf3e7\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\2a759a0389ec6265c704326607d2489b\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\2a759a0389ec6265c704326607d2489b\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\7b335fdac03d8df2cbf007e9d955691b\workspace\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\7b335fdac03d8df2cbf007e9d955691b\workspace\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\77eabb246a0f26c9f557a1688cc40da3\workspace\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\77eabb246a0f26c9f557a1688cc40da3\workspace\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\3dc55d49db575d4b9ff414f659e56f1d\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\3dc55d49db575d4b9ff414f659e56f1d\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\ea4d9bdc257e47fcbf060458cbfd209c\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\ea4d9bdc257e47fcbf060458cbfd209c\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\f45a4ba34128261e2624704ad32b818e\workspace\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\f45a4ba34128261e2624704ad32b818e\workspace\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\fc0d49c883c5f842a6da0a3d367e968a\workspace\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\fc0d49c883c5f842a6da0a3d367e968a\workspace\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\f275749f037b87bde9ce39c99a114871\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\f275749f037b87bde9ce39c99a114871\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\75c0d9906d5734752ace4123064b3312\workspace\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\75c0d9906d5734752ace4123064b3312\workspace\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\265e1b8ec982a88ccd460c23a785a1fa\workspace\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\265e1b8ec982a88ccd460c23a785a1fa\workspace\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\31323afea8c5060a19304b22341694cb\workspace\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\31323afea8c5060a19304b22341694cb\workspace\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\ac3dd766a4acca34aaf91a9ab1904ba1\workspace\transformed\lifecycle-viewmodel-2.8.3\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\ac3dd766a4acca34aaf91a9ab1904ba1\workspace\transformed\lifecycle-viewmodel-2.8.3\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\12db9e5e0e5d8176e00a0683c28ad2d8\workspace\transformed\jetified-lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\12db9e5e0e5d8176e00a0683c28ad2d8\workspace\transformed\jetified-lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\3f26993774ded5bc98913935a73c3c8d\workspace\transformed\jetified-lifecycle-livedata-core-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\3f26993774ded5bc98913935a73c3c8d\workspace\transformed\jetified-lifecycle-livedata-core-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\5659becb5c6f7e122863ba06f8bd5ee4\workspace\transformed\jetified-lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\5659becb5c6f7e122863ba06f8bd5ee4\workspace\transformed\jetified-lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\9b86f79bbc4eada64c9ceb94169a8a44\workspace\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\9b86f79bbc4eada64c9ceb94169a8a44\workspace\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\81e83a2578dae94de5dfc6b835d9b6b4\workspace\transformed\lifecycle-livedata-core-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\81e83a2578dae94de5dfc6b835d9b6b4\workspace\transformed\lifecycle-livedata-core-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\aea07dc4909accc35f686351da82da4c\workspace\transformed\lifecycle-livedata-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\aea07dc4909accc35f686351da82da4c\workspace\transformed\lifecycle-livedata-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\0e92422848dc7e258f439b10e6fc3994\workspace\transformed\jetified-lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\0e92422848dc7e258f439b10e6fc3994\workspace\transformed\jetified-lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\5438f01aad303f4a006895687d9b6f10\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\5438f01aad303f4a006895687d9b6f10\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\c8b5395c9674f190eba71e062ec50769\workspace\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\c8b5395c9674f190eba71e062ec50769\workspace\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\eca3fbc02f94e735f1c2d7fcf74a9bab\workspace\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\eca3fbc02f94e735f1c2d7fcf74a9bab\workspace\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\delta\.gradle\caches\9.3.0\transforms\ad8f021e6ba4da88830e1a572cceb381\workspace\transformed\jetified-security-crypto-1.1.0-alpha06\AndroidManifest.xml:20:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\delta\.gradle\caches\9.3.0\transforms\ad8f021e6ba4da88830e1a572cceb381\workspace\transformed\jetified-security-crypto-1.1.0-alpha06\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\76309bb0c937a76d12df1c3ff4cec575\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\76309bb0c937a76d12df1c3ff4cec575\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\d25d146d41c090dfa0a71b1d6309a616\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\d25d146d41c090dfa0a71b1d6309a616\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1af665aadaeaf1c98654edb6e9eb5b7\workspace\transformed\exifinterface-1.3.2\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1af665aadaeaf1c98654edb6e9eb5b7\workspace\transformed\exifinterface-1.3.2\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\7ffee465371a9fae2cbc5a0f91ca26c0\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\7ffee465371a9fae2cbc5a0f91ca26c0\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\c1ad5e3587a883e2d8c311dd2b8c9e05\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\c1ad5e3587a883e2d8c311dd2b8c9e05\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\906f4917c742b88ebf5e0b1826924f74\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\906f4917c742b88ebf5e0b1826924f74\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\f8e8f78f1ee7575dfbb4e1e3f41270dc\workspace\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\f8e8f78f1ee7575dfbb4e1e3f41270dc\workspace\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:3.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\b91a524b59467082634ac27cec1eafb1\workspace\transformed\jetified-transport-api-3.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:3.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\b91a524b59467082634ac27cec1eafb1\workspace\transformed\jetified-transport-api-3.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\4f94b9f143586cf7713d885627934345\workspace\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\4f94b9f143586cf7713d885627934345\workspace\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\04ed953f9ec7395fc28bfa05d4fc841b\workspace\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\04ed953f9ec7395fc28bfa05d4fc841b\workspace\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9dfeb2f6f4835166a7a96495f0453312\workspace\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9dfeb2f6f4835166a7a96495f0453312\workspace\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\5271ad1789c6cb4caae5a12df0bb6bfd\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\5271ad1789c6cb4caae5a12df0bb6bfd\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\5ce04e01efbcf7db2e46c20f2d503406\workspace\transformed\jetified-firebase-encoders-json-18.0.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\5ce04e01efbcf7db2e46c20f2d503406\workspace\transformed\jetified-firebase-encoders-json-18.0.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.microsoft.onnxruntime:onnxruntime-android:1.18.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\72bb05abf0e553eea66fa928ca688bb4\workspace\transformed\jetified-onnxruntime-android-1.18.0\AndroidManifest.xml:5:5-44
+MERGED from [com.microsoft.onnxruntime:onnxruntime-android:1.18.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\72bb05abf0e553eea66fa928ca688bb4\workspace\transformed\jetified-onnxruntime-android-1.18.0\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\AndroidManifest.xml
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\3590c0df826f2380fe61daf079526cde\workspace\transformed\jetified-camera-core-1.3.4\AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\3590c0df826f2380fe61daf079526cde\workspace\transformed\jetified-camera-core-1.3.4\AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\AndroidManifest.xml:31:17-103
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\9b86f79bbc4eada64c9ceb94169a8a44\workspace\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\9b86f79bbc4eada64c9ceb94169a8a44\workspace\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\906f4917c742b88ebf5e0b1826924f74\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\906f4917c742b88ebf5e0b1826924f74\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+intent#action:name:com.android.vending.billing.InAppBillingService.BIND
+ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:13:9-15:18
+action#com.android.vending.billing.InAppBillingService.BIND
+ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:14:13-91
+	android:name
+		ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:14:21-88
+intent#action:name:com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND
+ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:16:9-18:18
+action#com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND
+ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:17:13-116
+	android:name
+		ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:17:21-113
+meta-data#com.google.android.play.billingclient.version
+ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:22:9-24:37
+	android:value
+		ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:24:13-34
+	android:name
+		ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:23:13-73
+activity#com.android.billingclient.api.ProxyBillingActivity
+ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:26:9-30:75
+	android:exported
+		ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:29:13-37
+	android:configChanges
+		ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:28:13-96
+	android:theme
+		ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:30:13-72
+	android:name
+		ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:27:13-78
+activity#com.android.billingclient.api.ProxyBillingActivityV2
+ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:31:9-35:75
+	android:exported
+		ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:34:13-37
+	android:configChanges
+		ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:33:13-96
+	android:theme
+		ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:35:13-72
+	android:name
+		ADDED from [com.android.billingclient:billing:7.1.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\AndroidManifest.xml:32:13-80
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\b181c4e1908a7fbc726629cf65d6abbd\workspace\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\b181c4e1908a7fbc726629cf65d6abbd\workspace\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\b181c4e1908a7fbc726629cf65d6abbd\workspace\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\b181c4e1908a7fbc726629cf65d6abbd\workspace\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9cde68e7610a04fecc2f5d8dfc6fb1c3\workspace\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9cde68e7610a04fecc2f5d8dfc6fb1c3\workspace\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\delta\.gradle\caches\9.3.0\transforms\9cde68e7610a04fecc2f5d8dfc6fb1c3\workspace\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#com.voiceassist.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#com.voiceassist.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\9b86f79bbc4eada64c9ceb94169a8a44\workspace\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\9b86f79bbc4eada64c9ceb94169a8a44\workspace\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\delta\.gradle\caches\9.3.0\transforms\9b86f79bbc4eada64c9ceb94169a8a44\workspace\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:24:22-76
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:28:9-34:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:29:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:31:13-33:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:33:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\1930df630aac5b0cf7ec5c13a42c886c\workspace\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:32:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\delta\.gradle\caches\9.3.0\transforms\051469bddd7950276697b75eba44deca\workspace\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:33:13-132

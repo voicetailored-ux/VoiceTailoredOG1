@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.voiceassist.app-debug-42:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.voiceassist.app-main-44:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.voiceassist.app-debug-42:/xml_accessibility_service_config.xml.flat",
+        "source": "com.voiceassist.app-main-44:/xml/accessibility_service_config.xml"
+    },
+    {
+        "merged": "com.voiceassist.app-debug-42:/drawable_bg_input.xml.flat",
+        "source": "com.voiceassist.app-main-44:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.voiceassist.app-debug-42:/layout_activity_sign_in.xml.flat",
+        "source": "com.voiceassist.app-main-44:/layout/activity_sign_in.xml"
+    },
+    {
+        "merged": "com.voiceassist.app-debug-42:/drawable_bg_button_outline.xml.flat",
+        "source": "com.voiceassist.app-main-44:/drawable/bg_button_outline.xml"
+    },
+    {
+        "merged": "com.voiceassist.app-debug-42:/layout_activity_describe.xml.flat",
+        "source": "com.voiceassist.app-main-44:/layout/activity_describe.xml"
+    },
+    {
+        "merged": "com.voiceassist.app-debug-42:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.voiceassist.app-main-44:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.voiceassist.app-debug-42:/drawable_bg_circle_gold.xml.flat",
+        "source": "com.voiceassist.app-main-44:/drawable/bg_circle_gold.xml"
+    },
+    {
+        "merged": "com.voiceassist.app-debug-42:/layout_activity_main.xml.flat",
+        "source": "com.voiceassist.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.voiceassist.app-debug-42:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.voiceassist.app-main-44:/drawable/ic_launcher_foreground.xml"
+    }
+]

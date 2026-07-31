@@ -1,0 +1,45 @@
+com.voiceassist.app-appcompat-1.7.0-0 C:\Users\delta\.gradle\caches\9.3.0\transforms\005c8c6762ed4a3f1d65b03ecf5f8409\workspace\transformed\appcompat-1.7.0\res
+com.voiceassist.app-constraintlayout-2.0.1-1 C:\Users\delta\.gradle\caches\9.3.0\transforms\04e44cd1a49b856e5c401caccb876b51\workspace\transformed\constraintlayout-2.0.1\res
+com.voiceassist.app-fragment-1.5.4-2 C:\Users\delta\.gradle\caches\9.3.0\transforms\078487dcabd8dff62dc5ccc1321e6966\workspace\transformed\fragment-1.5.4\res
+com.voiceassist.app-jetified-lifecycle-runtime-ktx-release-3 C:\Users\delta\.gradle\caches\9.3.0\transforms\0e92422848dc7e258f439b10e6fc3994\workspace\transformed\jetified-lifecycle-runtime-ktx-release\res
+com.voiceassist.app-jetified-lifecycle-viewmodel-release-4 C:\Users\delta\.gradle\caches\9.3.0\transforms\12db9e5e0e5d8176e00a0683c28ad2d8\workspace\transformed\jetified-lifecycle-viewmodel-release\res
+com.voiceassist.app-drawerlayout-1.1.1-5 C:\Users\delta\.gradle\caches\9.3.0\transforms\23fa8daa5081fab5130798a7f6cbf3e7\workspace\transformed\drawerlayout-1.1.1\res
+com.voiceassist.app-coordinatorlayout-1.1.0-6 C:\Users\delta\.gradle\caches\9.3.0\transforms\2a759a0389ec6265c704326607d2489b\workspace\transformed\coordinatorlayout-1.1.0\res
+com.voiceassist.app-material-1.12.0-7 C:\Users\delta\.gradle\caches\9.3.0\transforms\308454ed809e3f38e19ee1b211d44964\workspace\transformed\material-1.12.0\res
+com.voiceassist.app-jetified-savedstate-1.2.1-8 C:\Users\delta\.gradle\caches\9.3.0\transforms\31323afea8c5060a19304b22341694cb\workspace\transformed\jetified-savedstate-1.2.1\res
+com.voiceassist.app-jetified-camera-core-1.3.4-9 C:\Users\delta\.gradle\caches\9.3.0\transforms\3590c0df826f2380fe61daf079526cde\workspace\transformed\jetified-camera-core-1.3.4\res
+com.voiceassist.app-jetified-lifecycle-livedata-core-ktx-2.8.3-10 C:\Users\delta\.gradle\caches\9.3.0\transforms\3f26993774ded5bc98913935a73c3c8d\workspace\transformed\jetified-lifecycle-livedata-core-ktx-2.8.3\res
+com.voiceassist.app-jetified-camera-view-1.3.4-11 C:\Users\delta\.gradle\caches\9.3.0\transforms\512b56db605ed03611bd325c2716e4c6\workspace\transformed\jetified-camera-view-1.3.4\res
+com.voiceassist.app-core-runtime-2.2.0-12 C:\Users\delta\.gradle\caches\9.3.0\transforms\5271ad1789c6cb4caae5a12df0bb6bfd\workspace\transformed\core-runtime-2.2.0\res
+com.voiceassist.app-jetified-lifecycle-viewmodel-savedstate-2.8.3-13 C:\Users\delta\.gradle\caches\9.3.0\transforms\5438f01aad303f4a006895687d9b6f10\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.3\res
+com.voiceassist.app-jetified-lifecycle-runtime-release-14 C:\Users\delta\.gradle\caches\9.3.0\transforms\5659becb5c6f7e122863ba06f8bd5ee4\workspace\transformed\jetified-lifecycle-runtime-release\res
+com.voiceassist.app-jetified-emoji2-1.3.0-15 C:\Users\delta\.gradle\caches\9.3.0\transforms\56a1a26f2a6a47338f79924ad1a039e4\workspace\transformed\jetified-emoji2-1.3.0\res
+com.voiceassist.app-jetified-emoji2-views-helper-1.3.0-16 C:\Users\delta\.gradle\caches\9.3.0\transforms\5d04b0c41fc42c8ed1713e11aa91a643\workspace\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.voiceassist.app-jetified-appcompat-resources-1.7.0-17 C:\Users\delta\.gradle\caches\9.3.0\transforms\61f1564ea64e4793743794a631eff82d\workspace\transformed\jetified-appcompat-resources-1.7.0\res
+com.voiceassist.app-jetified-profileinstaller-1.3.1-18 C:\Users\delta\.gradle\caches\9.3.0\transforms\694414c19950762004229f6086a2f566\workspace\transformed\jetified-profileinstaller-1.3.1\res
+com.voiceassist.app-jetified-viewpager2-1.0.0-19 C:\Users\delta\.gradle\caches\9.3.0\transforms\6acddf719b7d8a29264cda0ff32e9100\workspace\transformed\jetified-viewpager2-1.0.0\res
+com.voiceassist.app-recyclerview-1.1.0-20 C:\Users\delta\.gradle\caches\9.3.0\transforms\75c0d9906d5734752ace4123064b3312\workspace\transformed\recyclerview-1.1.0\res
+com.voiceassist.app-transition-1.5.0-21 C:\Users\delta\.gradle\caches\9.3.0\transforms\7b335fdac03d8df2cbf007e9d955691b\workspace\transformed\transition-1.5.0\res
+com.voiceassist.app-jetified-activity-1.8.0-22 C:\Users\delta\.gradle\caches\9.3.0\transforms\7e414c4cf68a6cad66fe2a6566a48c9d\workspace\transformed\jetified-activity-1.8.0\res
+com.voiceassist.app-lifecycle-livedata-core-2.8.3-23 C:\Users\delta\.gradle\caches\9.3.0\transforms\81e83a2578dae94de5dfc6b835d9b6b4\workspace\transformed\lifecycle-livedata-core-2.8.3\res
+com.voiceassist.app-jetified-startup-runtime-1.1.1-24 C:\Users\delta\.gradle\caches\9.3.0\transforms\906f4917c742b88ebf5e0b1826924f74\workspace\transformed\jetified-startup-runtime-1.1.1\res
+com.voiceassist.app-jetified-lifecycle-process-2.8.3-25 C:\Users\delta\.gradle\caches\9.3.0\transforms\9b86f79bbc4eada64c9ceb94169a8a44\workspace\transformed\jetified-lifecycle-process-2.8.3\res
+com.voiceassist.app-jetified-play-services-basement-18.4.0-26 C:\Users\delta\.gradle\caches\9.3.0\transforms\9cde68e7610a04fecc2f5d8dfc6fb1c3\workspace\transformed\jetified-play-services-basement-18.4.0\res
+com.voiceassist.app-jetified-billing-7.1.1-27 C:\Users\delta\.gradle\caches\9.3.0\transforms\a05b4265740d4943106b58f2feb7e39b\workspace\transformed\jetified-billing-7.1.1\res
+com.voiceassist.app-jetified-security-crypto-1.1.0-alpha06-28 C:\Users\delta\.gradle\caches\9.3.0\transforms\ad8f021e6ba4da88830e1a572cceb381\workspace\transformed\jetified-security-crypto-1.1.0-alpha06\res
+com.voiceassist.app-lifecycle-livedata-2.8.3-29 C:\Users\delta\.gradle\caches\9.3.0\transforms\aea07dc4909accc35f686351da82da4c\workspace\transformed\lifecycle-livedata-2.8.3\res
+com.voiceassist.app-jetified-play-services-base-18.5.0-30 C:\Users\delta\.gradle\caches\9.3.0\transforms\b181c4e1908a7fbc726629cf65d6abbd\workspace\transformed\jetified-play-services-base-18.5.0\res
+com.voiceassist.app-core-1.13.1-31 C:\Users\delta\.gradle\caches\9.3.0\transforms\bf89162ae3a323bacc1f2afbf831c8e8\workspace\transformed\core-1.13.1\res
+com.voiceassist.app-jetified-core-ktx-1.13.1-32 C:\Users\delta\.gradle\caches\9.3.0\transforms\c8b5395c9674f190eba71e062ec50769\workspace\transformed\jetified-core-ktx-1.13.1\res
+com.voiceassist.app-jetified-camera-camera2-1.3.4-33 C:\Users\delta\.gradle\caches\9.3.0\transforms\d1605c98270786301997c3625fc57544\workspace\transformed\jetified-camera-camera2-1.3.4\res
+com.voiceassist.app-cardview-1.0.0-34 C:\Users\delta\.gradle\caches\9.3.0\transforms\d25d146d41c090dfa0a71b1d6309a616\workspace\transformed\cardview-1.0.0\res
+com.voiceassist.app-jetified-camera-lifecycle-1.3.4-35 C:\Users\delta\.gradle\caches\9.3.0\transforms\e45b58b2849cbb1fc9033c5a0690bfc4\workspace\transformed\jetified-camera-lifecycle-1.3.4\res
+com.voiceassist.app-jetified-camera-video-1.3.4-36 C:\Users\delta\.gradle\caches\9.3.0\transforms\e4dd9e475bc457115b7324da4b796340\workspace\transformed\jetified-camera-video-1.3.4\res
+com.voiceassist.app-jetified-annotation-experimental-1.4.0-37 C:\Users\delta\.gradle\caches\9.3.0\transforms\eca3fbc02f94e735f1c2d7fcf74a9bab\workspace\transformed\jetified-annotation-experimental-1.4.0\res
+com.voiceassist.app-pngs-38 C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\build\generated\res\pngs\debug
+com.voiceassist.app-resValues-39 C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\build\generated\res\resValues\debug
+com.voiceassist.app-packageDebugResources-40 C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.voiceassist.app-packageDebugResources-41 C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.voiceassist.app-debug-42 C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.voiceassist.app-debug-43 C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\debug\res
+com.voiceassist.app-main-44 C:\Users\delta\Desktop\New folder\VoiceTailored-v2\app\src\main\res

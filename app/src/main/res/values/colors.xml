@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core palette: near-black background, warm gold accent, soft
+         off-white text. Kept to a small, consistent set of colors on
+         purpose - a "luxury" look comes from restraint and contrast,
+         not from more colors. -->
+    <color name="tailor_background">#0A0A0A</color>
+    <color name="tailor_surface">#161412</color>
+    <color name="tailor_surface_border">#3A3226</color>
+
+    <color name="tailor_gold">#C9A227</color>
+    <color name="tailor_gold_dim">#8C7420</color>
+
+    <color name="tailor_text_primary">#F5F0E6</color>
+    <color name="tailor_text_secondary">#A69C8A</color>
+    <color name="tailor_text_hint">#6B6255</color>
+</resources>

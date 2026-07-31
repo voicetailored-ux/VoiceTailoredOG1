@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tailor_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="VoiceTailored"
+            android:textColor="@color/tailor_gold"
+            android:textSize="28sp"
+            android:letterSpacing="0.05"
+            android:textStyle="bold" />
+
+        <!-- Paywall: shown whenever there's no active subscription.
+             Everything below this stays hidden until subscribed. -->
+        <TextView
+            android:id="@+id/paywallMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:text="Tailor requires a subscription to use. Choose a plan below to get started — everything is included."
+            style="@style/Tailor.Text.Body"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/subscriptionStatusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Subscribe to start using Tailor."
+            style="@style/Tailor.Text.Secondary"
+            android:gravity="center" />
+
+        <Button
+            android:id="@+id/upgradeMonthlyButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Subscribe monthly — $5/month"
+            style="@style/Tailor.Button.Secondary" />
+
+        <Button
+            android:id="@+id/upgradeYearlyButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Subscribe yearly — $50/year"
+            style="@style/Tailor.Button.Secondary" />
+
+        <!-- Everything below is hidden until subscribed. -->
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="40dp"
+            android:text="Say 'Hey Tailor' any time, or tap the button and speak."
+            style="@style/Tailor.Text.Body"
+            android:gravity="center"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/listenButton"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:text="Speak"
+            android:textSize="22sp"
+            style="@style/Tailor.Button.Primary"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/enableServiceButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:text="Turn on screen access (one-time setup)"
+            style="@style/Tailor.Button.Secondary"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/wakeWordButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Wake word: hey tailor (tap to change)"
+            style="@style/Tailor.Button.Secondary"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/signOutButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Sign out"
+            style="@style/Tailor.Button.Secondary"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>

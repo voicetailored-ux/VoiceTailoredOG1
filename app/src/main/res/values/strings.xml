@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoiceTailored</string>
+    <string name="accessibility_service_description">
+        Lets Tailor read what is on your screen and tap things for
+        you, so it can carry out spoken requests like "open my messages,"
+        "read this page to me," or "turn up the brightness."
+    </string>
+</resources>

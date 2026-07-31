@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.voiceassist.app-mergeDebugResources-41:/layout/activity_describe.xml",
+        "source": "com.voiceassist.app-main-44:/layout/activity_describe.xml"
+    },
+    {
+        "merged": "com.voiceassist.app-mergeDebugResources-41:/layout/activity_main.xml",
+        "source": "com.voiceassist.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.voiceassist.app-mergeDebugResources-41:/layout/activity_sign_in.xml",
+        "source": "com.voiceassist.app-main-44:/layout/activity_sign_in.xml"
+    }
+]

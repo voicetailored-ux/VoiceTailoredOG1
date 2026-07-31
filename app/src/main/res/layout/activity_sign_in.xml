@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tailor_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="VoiceTailored"
+            android:textColor="@color/tailor_gold"
+            android:textSize="28sp"
+            android:letterSpacing="0.05"
+            android:textStyle="bold" />
+
+        <!-- Debug-build-only bypass — SignInActivity only sets this
+             visible when BuildConfig.DEBUG is true, so it's a dead,
+             unreachable branch in any release build compiled for Play.
+             No password, no backend call: it just sets a local session
+             + subscribed flag directly. See SignInActivity.kt. -->
+        <Button
+            android:id="@+id/devBypassButton"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginBottom="16dp"
+            android:text="DEV"
+            android:textSize="11sp"
+            android:padding="0dp"
+            android:contentDescription="Developer bypass sign in — debug builds only"
+            style="@style/Tailor.Button.Primary"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/authStatusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:text="Sign in or create an account to continue."
+            style="@style/Tailor.Text.Body"
+            android:gravity="center" />
+
+        <!-- Step 1: phone + password, used for both sign-in and sign-up. -->
+        <LinearLayout
+            android:id="@+id/credentialsStep"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/phoneInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="Phone number, e.g. +15551234567"
+                android:inputType="phone"
+                android:autofillHints="phoneNumber"
+                android:importantForAutofill="yes"
+                style="@style/Tailor.Input" />
+
+            <EditText
+                android:id="@+id/passwordInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:autofillHints="password"
+                android:importantForAutofill="yes"
+                style="@style/Tailor.Input" />
+
+            <Button
+                android:id="@+id/primaryAuthButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Sign In"
+                style="@style/Tailor.Button.Secondary" />
+
+            <Button
+                android:id="@+id/toggleModeButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="New here? Create an account"
+                style="@style/Tailor.Button.Secondary" />
+
+        </LinearLayout>
+
+        <!-- Step 2: verification code, shown only right after sign-up. -->
+        <LinearLayout
+            android:id="@+id/verifyStep"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/verifyExplanationText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="We've texted a 6-digit code to your phone. Enter it below to finish creating your account."
+                style="@style/Tailor.Text.Secondary"
+                android:gravity="center" />
+
+            <EditText
+                android:id="@+id/codeInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:hint="6-digit code"
+                android:inputType="number"
+                android:maxLength="6"
+                style="@style/Tailor.Input" />
+
+            <Button
+                android:id="@+id/verifyButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Verify"
+                style="@style/Tailor.Button.Secondary" />
+
+            <Button
+                android:id="@+id/resendCodeButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Resend code"
+                style="@style/Tailor.Button.Secondary" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

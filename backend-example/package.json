@@ -1,0 +1,17 @@
+{
+  "name": "voicetailored-backend-example",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Example backend for VoiceTailored: holds the Anthropic API key and Twilio credentials, exposes /plan, /describe, and /auth/*.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "bcryptjs": "^2.4.3"
+  }
+}

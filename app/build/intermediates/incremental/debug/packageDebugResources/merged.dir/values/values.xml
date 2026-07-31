@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tailor_background">#0A0A0A</color>
+    <color name="tailor_gold">#C9A227</color>
+    <color name="tailor_gold_dim">#8C7420</color>
+    <color name="tailor_surface">#161412</color>
+    <color name="tailor_surface_border">#3A3226</color>
+    <color name="tailor_text_hint">#6B6255</color>
+    <color name="tailor_text_primary">#F5F0E6</color>
+    <color name="tailor_text_secondary">#A69C8A</color>
+    <string name="accessibility_service_description">
+        Lets Tailor read what is on your screen and tap things for
+        you, so it can carry out spoken requests like "open my messages,"
+        "read this page to me," or "turn up the brightness."
+    </string>
+    <string name="app_name">VoiceTailored</string>
+    <style name="Tailor"/>
+    <style name="Tailor.Button"/>
+    <style name="Tailor.Button.Primary">
+        <item name="android:background">@drawable/bg_circle_gold</item>
+        <item name="android:textColor">#0A0A0A</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+    </style>
+    <style name="Tailor.Button.Secondary">
+        <item name="android:background">@drawable/bg_button_outline</item>
+        <item name="android:textColor">@color/tailor_gold</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+    </style>
+    <style name="Tailor.Input">
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:textColor">@color/tailor_text_primary</item>
+        <item name="android:textColorHint">@color/tailor_text_hint</item>
+    </style>
+    <style name="Tailor.Text"/>
+    <style name="Tailor.Text.Body">
+        <item name="android:textColor">@color/tailor_text_primary</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+    <style name="Tailor.Text.Secondary">
+        <item name="android:textColor">@color/tailor_text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="Tailor.Text.SectionLabel">
+        <item name="android:textColor">@color/tailor_gold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+    <style name="Theme.Tailor" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/tailor_background</item>
+        <item name="colorPrimary">@color/tailor_gold</item>
+        <item name="colorPrimaryDark">@color/tailor_background</item>
+        <item name="colorAccent">@color/tailor_gold</item>
+        <item name="android:textColorPrimary">@color/tailor_text_primary</item>
+        <item name="android:textColorSecondary">@color/tailor_text_secondary</item>
+    </style>
+</resources>

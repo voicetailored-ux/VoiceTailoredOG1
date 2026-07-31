@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Tailor" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/tailor_background</item>
+        <item name="colorPrimary">@color/tailor_gold</item>
+        <item name="colorPrimaryDark">@color/tailor_background</item>
+        <item name="colorAccent">@color/tailor_gold</item>
+        <item name="android:textColorPrimary">@color/tailor_text_primary</item>
+        <item name="android:textColorSecondary">@color/tailor_text_secondary</item>
+    </style>
+
+    <!-- Base styles for hierarchy -->
+    <style name="Tailor" />
+    <style name="Tailor.Text" />
+    <style name="Tailor.Button" />
+
+    <style name="Tailor.Text.Body">
+        <item name="android:textColor">@color/tailor_text_primary</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="Tailor.Text.Secondary">
+        <item name="android:textColor">@color/tailor_text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="Tailor.Text.SectionLabel">
+        <item name="android:textColor">@color/tailor_gold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Primary circular call-to-action ("Speak"): gold fill, black text,
+         so it reads as the one clearly dominant action on the screen. -->
+    <style name="Tailor.Button.Primary">
+        <item name="android:background">@drawable/bg_circle_gold</item>
+        <item name="android:textColor">#0A0A0A</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+    </style>
+
+    <!-- Everything else: quiet gold-outlined buttons on the dark surface,
+         so the Speak button stays visually dominant. -->
+    <style name="Tailor.Button.Secondary">
+        <item name="android:background">@drawable/bg_button_outline</item>
+        <item name="android:textColor">@color/tailor_gold</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+    </style>
+
+    <style name="Tailor.Input">
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:textColor">@color/tailor_text_primary</item>
+        <item name="android:textColorHint">@color/tailor_text_hint</item>
+    </style>
+
+</resources>
